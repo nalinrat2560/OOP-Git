@@ -46,11 +46,13 @@ class Truck(Car):
 print("--- Testing Inheritance & Encapsulation ---")
 my_ev = ElectricCar("Tesla Model 3", 75)
 my_ev.drive()
+print("Is moving:",my_ev.is_moving)
 my_ev.charge()
 my_ev.update_mileage(150)
 my_ev.read_mileage()
 my_ev.update_mileage(100)
 my_ev.apply_brake()
+print("Is moving:",my_ev.is_moving)
 
 print("\n--- Testing Polymorphism ---")
 garage = [Car("Toyota"), ElectricCar("BYD", 60), Truck("Volvo")]
