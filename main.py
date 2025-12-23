@@ -1,7 +1,8 @@
 class Car:
     def __init__(self, model):
         self.model = model
-        self.__mileage = 0 
+        self.__mileage = 0
+        self.is_moving = True
 
     def drive(self):
         print(f"{self.model} is driving!")
@@ -14,6 +15,10 @@ class Car:
             self.__mileage = new_miles
         else:
             print("Error: You can't roll back mileage!")
+
+    def apply_brake(self):
+        print("Slowing down...")
+        self.is_moving = False
 
 
     def make_sound(self):
