@@ -49,7 +49,8 @@ my_ev.drive()
 my_ev.charge()
 my_ev.update_mileage(150)
 my_ev.read_mileage()
-my_ev.update_mileage(100) 
+my_ev.update_mileage(100)
+my_ev.apply_brake()
 
 print("\n--- Testing Polymorphism ---")
 garage = [Car("Toyota"), ElectricCar("BYD", 60), Truck("Volvo")]
